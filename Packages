@@ -62,3 +62,25 @@ Description: Aevorion OS desktop integration and system applications
  Installation media: retained dependency preflight, signed EFI verification and matching platform package; strengthened installer resource checks.
  Automatic installation and full system rollback are not enabled. Physical hardware and the complete upgrade/recovery path still require validation.
 
+Package: aevorion-platform
+Version: 0.0.7-1
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1068
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.7-1_amd64.deb
+Size: 139400
+MD5sum: 47974075837507ea946e93c9960a9ce8
+SHA1: 086b981eb00c9128b75619b3b5821219637d99d5
+SHA256: b1331180c1b3a57d10953dc66679a5d8a197aba8911a865ce11b912c2c9f986e
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Desktop experience: centered taskbar by default, independent local Search popup, modern Start with pinned apps, recent activity, category browsing and power actions. Taskbar preferences live in native System Settings; left alignment, search box/icon/hidden, size, transparency, visibility, window previews, grouping, hover effects and show desktop are configurable. Existing native taskbar pins are preserved by the migration.
+ Search: local application, settings and bounded filename search in common user folders, including Wine apps registered as desktop entries. Search history is local and can be cleared. Start pins can be reordered through context actions. No web search is sent from this interface.
+ Sign-in: redesigned SDDM clock, account selection, dark controls, password visibility, session and power controls. Native lock screen retains KDE authentication and uses matching wallpaper unless customized.
+ Boot: installed GRUB branding and a shorter hidden timeout while retaining recovery entries and signed boot components. Existing kernel loading text may still briefly appear. Diagnostics include startup timings.
+ System Update: retains the signed repository, persistent service, repair, retry and integrity safeguards introduced in 0.0.6-2. This is the first planned in-place test using that backend. VM validation is required before claiming complete reliability.
+
