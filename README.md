@@ -62,13 +62,3 @@ Third-party software distributed through this repository remains subject to its 
 ---
 
 Maintained by Aevorion Systems.
-
-## Licensing
-
-Copyright © 2026 Aevorion Systems. All rights reserved.
-
-Aevorion's proprietary components are available for personal and commercial use under the Aevorion Software License.
-
-Unauthorized modification and redistribution of proprietary components are prohibited.
-
-Third-party and open-source components remain subject to their respective licenses. See the LICENSE file for further information.
