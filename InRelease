@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Aevorion Systems
+Label: Aevorion OS
+Architectures: amd64 all
+Description: Aevorion OS platform updates
+Date: Mon, 21 Dec 2026 05:18:17 GMT
+Valid-Until: Sun, 21 Mar 2027 05:18:17 GMT
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2               20 Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 Packages
+ 7e8e93f4a89ce7fae011403e14a1d53544c6e6f6b6010d61129dc27937806d2b03802610d7999eab33a4c36b0f9e001d9d76001b8354087634c1aa9c740c536f               20 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEUZcEQyV7GM/JiZ3xYIN5/82swRsFAmsotpkACgkQYIN5/82s
+wRs/1g/+KsWx2fp9uNw8DAD2Fi5EYdrCwuigivWY0tZZLfkv0ZOsFYUynqmUWS1v
+QdWf589fyNEsCzfq84HFitirq6cTMTT4AqvpDvPCs/GRqYrrelAnOjJvGiJEQLGK
++kiPOkUFxrhcj4sHUW+sYOHCLk4wGhAXUTGpjUs5hCc8UYpvrrrtoF9fScvoJ9gL
+w4xNtWGUV4JVOgmY+8+J8ImCVU0TyiBvfbkE3RUya2kAMgp7UgY84O8/4zupCf/G
+ypvPwMvT0zlU1vRmS2eZEBPHlYkTEUk018NS/Jy8niJUp79w5ketPnrKQUwgtoSX
+EjrRNahQI+Ixj7KT5l9DKnonSFFaO63tqY5ySJbgNMYhUJiEZkoqrwGfiaACz4mg
+N61yKGpwb/bSmFAacJUcypsBdPAU6/4UKXdnDBDI9oNKtvYXnInEfSMhZgJBg+g9
+rpmIeKLgslfFmtbguljhqBLkWK9fzwTEsU385mJA9D8ViDg3pHNqq2+ffLEo7/bq
+xO5BQL/gzzVx0c8UQyYaNnQKJRNR2B0BrjLUfE7tyIOsfnxIa25sVxOA5BpZqEL+
+dAkj3GVXBjjzi6YNd3j0edFrfspQ3SZBS/ktEK143NwaGEdhOJtE3M1RvYrTblmL
+ohL1xlc1tuqn5IsR4DBz0y7M6/jzLLGqy97G6BPFtZcv6FNsYOI=
+=+E6y
+-----END PGP SIGNATURE-----
