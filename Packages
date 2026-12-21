@@ -106,3 +106,23 @@ Description: Aevorion OS desktop integration and system applications
  Boot: suppress the two stock GRUB loading messages in the default Linux entry when the generated configuration matches the expected format and passes GRUB syntax validation. Recovery entries, signed EFI binaries and kernel arguments remain unchanged. Kernel update hooks reapply the cosmetic filter; manual grub-mkconfig runs can restore the messages.
  System Update: retain the previously tested signed update backend and version checks. This hotfix requires graphical runtime testing of taskbar recovery, popup placement, native session prompts and boot behavior.
 
+Package: aevorion-platform
+Version: 0.0.7-3
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1084
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.7-3_amd64.deb
+Size: 111332
+MD5sum: d552d6d5fd87d0c1db9d59494df419df
+SHA1: 802a479995331345da82f9a85011f6ebbd10dc00
+SHA256: 9420bd8852cdc6abf07819268b7652bfcf4a7961d805178a9113f74780374ba8
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Desktop polish: keep the verified taskbar layout and native task manager; use the actual panel-window midpoint for Start and independent Search, reapply the native popup anchor once the window appears, and retain button anchoring for left alignment. Larger screen-bounded menus, wrapped search categories, larger Start logo, softer inner background and opening fades improve readability. Search history is recorded on result launch, normalizes completed prefix selections and retains local privacy. Clear search history no longer removes recent apps.
+ Power experience: the Plymouth splash uses the actual shutdown, reboot or update mode to display Shutting down, Rebooting or Installing updates with the Aevorion logo and animated spinner. Normal startup retains only the logo and spinner; an explicit black installed GRUB canvas replaces intermediate branded artwork. Native password prompts, recovery entries, hidden GRUB menu, quiet default-entry filter and signed EFI payloads remain intact. Firmware or display-mode transitions can still cause brief blank screens. No new offline update mechanism is introduced.
+ System Update: preserve the previously verified updater, signature checks, taskbar migration, fallback and native session actions. Boot inputs changed, so this release requires one initramfs and GRUB refresh. The source regressions pass; graphical positioning, Plymouth execution, and the real update and reboot require VM validation.
+
