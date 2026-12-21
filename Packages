@@ -1,0 +1,40 @@
+Package: aevorion-platform
+Version: 0.0.5-7
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.5-7_amd64.deb
+Size: 77748
+MD5sum: 722febb9feaeb570f944d1025a6423b5
+SHA1: 2883a93e77be789e36cc8ebbe4b0e193d2aac7d6
+SHA256: 1e3e3fbaac03679aaee228d0ed1cb4a51435913e4175708d5f605c83a125a929
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Native KDE System Settings with Home, About, and authenticated System Update pages.
+ Corrected Start menu File Explorer launcher and removed the duplicate Settings application.
+ Cleaned up the boot menu and corrected selection spacing.
+
+Package: aevorion-platform
+Version: 0.0.6-1
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.6-1_amd64.deb
+Size: 80408
+MD5sum: acffa7441381d7c838e431f06a7e96e0
+SHA1: 6bdcc2917c7297a2b4d43d1172a5fdcef0311c79
+SHA256: 6ecbfaa2da8f62ba0c16f97e056bf0d36f5cbf79fedfe94f21f95194e37a26dc
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Settings: launch Home by default, use native KDE navigation for System Update and Accounts, and refine the responsive Home cards.
+ Sign-in: select an existing local account, remember the last user, show/hide password, and suppress the automatically displayed virtual keyboard.
+ Appearance: consistent square vector icons with Breeze fallback and light/dark variants.
+ System Update: a seven-day pause/resume option, clearer status, shared operation detection, and desktop notifications. Existing signed package verification and version checks remain in place.
+ Installation media: include SquashFS and partitioning tools, preflight prerequisites, a dark installation slideshow, support links and version-specific release notes. Installation remains restricted to UEFI virtual machines pending physical-hardware testing.
+
