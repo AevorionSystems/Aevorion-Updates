@@ -126,3 +126,24 @@ Description: Aevorion OS desktop integration and system applications
  Power experience: the Plymouth splash uses the actual shutdown, reboot or update mode to display Shutting down, Rebooting or Installing updates with the Aevorion logo and animated spinner. Normal startup retains only the logo and spinner; an explicit black installed GRUB canvas replaces intermediate branded artwork. Native password prompts, recovery entries, hidden GRUB menu, quiet default-entry filter and signed EFI payloads remain intact. Firmware or display-mode transitions can still cause brief blank screens. No new offline update mechanism is introduced.
  System Update: preserve the previously verified updater, signature checks, taskbar migration, fallback and native session actions. Boot inputs changed, so this release requires one initramfs and GRUB refresh. The source regressions pass; graphical positioning, Plymouth execution, and the real update and reboot require VM validation.
 
+Package: aevorion-platform
+Version: 0.0.7-4
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1096
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.7-4_amd64.deb
+Size: 113680
+MD5sum: 15ebea0b9bb4bb684e05943f7c802544
+SHA1: f3dfdaecd8714dd01e41521e5342f4fce93b6089
+SHA256: 3266c175eca9c328521f44dec0c8307f723233207fae8629cc6f2330e0b967ad
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Unified Search: typing or clicking the search field in Start transitions its existing popup into the same search surface used by taskbar Search, preserving the query and sharing the local catalog, result actions and history. Escape returns to Start when entered from Start, otherwise closes Search. The taskbar still has two native Plasma entry points; their common QML source is kept byte-identical and checked during validation.
+ Desktop polish: font-measured category buttons with explicit labels, wrapped filters, separate scrollbar gutter, softer selection highlight, more opaque rounded theme-tinted surface, responsive dimensions based on the current logical display and panel height, and adaptive result preview. Centered/left anchoring, panel migration, pins and native power actions are retained.
+ Settings dialogs: all four custom System Update confirmation prompts share a window-overlay-centered modal with wrapped content, responsive width and height, descriptive action buttons, consistent dimming and safe Cancel focus. Native authentication dialogs and existing update authorization remain unchanged.
+ Reliability: no change to the boot assets, update worker, signed repository, package recovery or taskbar migration. Existing 0.0.7-3 installations should not require another boot-file refresh unless one is pending. Actual QML parsing, native compilation, popup placement, scaling and VM runtime behavior require validation on the Debian builder and installed test VM.
+
