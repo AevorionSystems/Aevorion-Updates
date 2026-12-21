@@ -38,3 +38,27 @@ Description: Aevorion OS desktop integration and system applications
  System Update: a seven-day pause/resume option, clearer status, shared operation detection, and desktop notifications. Existing signed package verification and version checks remain in place.
  Installation media: include SquashFS and partitioning tools, preflight prerequisites, a dark installation slideshow, support links and version-specific release notes. Installation remains restricted to UEFI virtual machines pending physical-hardware testing.
 
+Package: aevorion-platform
+Version: 0.0.6-2
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 888
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.6-2_amd64.deb
+Size: 88540
+MD5sum: c3372a2be532e07c2cfae654f37830d6
+SHA1: a21e748adefb4d1c203cf6a4f16a6cfb542427f8
+SHA256: fcbe446f7e6b838a4f44f673b7241d30ef87a3a528442ce36547a07efa9ed3b8
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Reliability hotfix for Aevorion OS 0.0.6.
+ System Update: durable update operations, package repair and retry, accurate progress and local timestamps, clearer errors, disk-space and package-database checks, and signed repository refresh safeguards.
+ Sign-in: corrected QML, improved account selection and password entry; retained SDDM fallback and disabled automatic virtual keyboard activation.
+ Maintenance: skip boot-file regeneration for ordinary desktop updates, preserve configuration backups, record recovery outcomes, and validate QML before building or staging packages.
+ Preferences: pause for one to five weeks, optional background downloads on confirmed unmetered connections, active-hours presets and explicitly approved restart scheduling.
+ Installation media: retained dependency preflight, signed EFI verification and matching platform package; strengthened installer resource checks.
+ Automatic installation and full system rollback are not enabled. Physical hardware and the complete upgrade/recovery path still require validation.
+
