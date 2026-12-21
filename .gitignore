@@ -1,0 +1,64 @@
+# Signing credentials
+.gnupg/
+.gpg-private/
+private/
+secrets/
+signing-keys/
+private-keys/
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*.secret
+*.private
+secring.gpg
+private-keys-v1.d/
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Local build files
+build/
+builds/
+cache/
+.cache/
+tmp/
+temp/
+staging/
+*.iso
+*.img
+*.vhd
+*.vhdx
+*.partial
+*.part
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local backups
+*.bak
+*.old
+*.backup
