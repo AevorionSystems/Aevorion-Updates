@@ -242,3 +242,47 @@ Description: Aevorion OS desktop integration and system applications
  Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
  Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
 
+Package: aevorion-platform
+Version: 0.0.8-4
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1328
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.8-4_amd64.deb
+Size: 132764
+MD5sum: cc5b4f7cc58e4aa2549d5b689dfca38d
+SHA1: 76c197e5350d4d6eb05edee84983b9d0b0fc6db3
+SHA256: 1c88641f20a2707cda8e5bc8de8b90bdee98c26edc8fa5186009151e85c069c2
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ # 0.0.8-4 — Live controls and popup transitions
+ .
+ - Display and Sound now submit actual device adjustments during dragging, with a 50 ms coalescing timer, one in-flight write per slider, latest-value queuing and immediate final-value flush. Pause full status polling during pointer gestures and reconcile on completion. Audio remains unavailable without a real output. Native service/device response latency still applies.
+ - Wi-Fi and Bluetooth circular icon hit targets toggle adapter power without opening a menu; the rest of each tile opens its dedicated page. Unavailable adapters and outstanding radio operations disable power toggles. Return confirmed radio state from the existing allowlisted system helper.
+ - In-panel navigation uses an approximately 265 ms directional fade/slide, respects reduced motion, keeps the native popup frame stationary and resets scroll position. Opening/closing the outer panel remains a compositor operation.
+ - Start/Search synchronize expansion on native popup hide and release only their own mouse-activated compact focus after closure. Preserve keyboard focus behavior and existing centering; this targets a possible residual panel focus line, not a confirmed compositor root cause.
+ - Existing visual theme, desktop migration, installer, Wine and signed update policy are unchanged.
+ - Native QML validation, actual Hyper-V rendering, physical brightness/audio and Wi-Fi/Bluetooth remain runtime acceptance items.
+ .
+ ---
+ .
+ # 0.0.8-3 — Control Center slider hotfix
+ .
+ - Give both sliders a 32px interaction target and explicit pointer capture; remove the conditional value binding that could compete with user input.
+ - Update the thumb and percentage immediately while dragging, commit on release (keyboard changes are debounced), serialize writes per slider, discard pre-write status responses and read back the current device value after writes finish.
+ - Keep Sound disabled if no real audio output exists. Do not simulate unsupported brightness changes. Preserve r2 visuals, backend interfaces, migration, installer and signed-update policy.
+ - Native Qt pointer delivery and physical brightness/audio remain pending.
+ .
+ ---
+ .
+ Aevorion OS 0.0.8-2 — Hybrid desktop refinement
+ Reapply the chosen layout after the Plasma session is ready. Record completion only after successful verification; preserve intended settings for retry and report fallback failures.
+ Use a single native rounded popup surface for Start, Search and Control Center. Adjust glass theme, top-panel opacity and spacing. Use native whole-window slide animation with the compositor's motion settings.
+ Replace missing control glyphs with bundled Aevorion icons. Put main System Settings beside Customize in Control Center.
+ Read modern PowerDevil per-display brightness; fall back to legacy interface only if necessary. Reject dummy audio endpoints, disable unavailable sliders and avoid rewriting actively dragged values.
+ Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
+ Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
+

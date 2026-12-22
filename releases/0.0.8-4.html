@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Release notes — 0.0.8-4 | Aevorion OS</title><style>body{margin:0;background:#101827;color:#e6edf9;font:16px/1.6 system-ui,sans-serif}main{max-width:820px;margin:60px auto;padding:0 24px}a{color:#a6c9ff}nav a{margin-right:18px}h1{font-size:2.2rem}section{padding:20px;background:#1b2940;border:1px solid #344a66;border-radius:12px;margin:16px 0}pre{white-space:pre-wrap;font:inherit}small{color:#aabbd3}</style><main><nav><a href="../index.html">Updates</a><a href="../support.html">Support</a><a href="../known-issues.html">Known issues</a></nav><h1>Release notes — 0.0.8-4</h1><section><pre># 0.0.8-4 — Live controls and popup transitions
+
+- Display and Sound now submit actual device adjustments during dragging, with a 50 ms coalescing timer, one in-flight write per slider, latest-value queuing and immediate final-value flush. Pause full status polling during pointer gestures and reconcile on completion. Audio remains unavailable without a real output. Native service/device response latency still applies.
+- Wi-Fi and Bluetooth circular icon hit targets toggle adapter power without opening a menu; the rest of each tile opens its dedicated page. Unavailable adapters and outstanding radio operations disable power toggles. Return confirmed radio state from the existing allowlisted system helper.
+- In-panel navigation uses an approximately 265 ms directional fade/slide, respects reduced motion, keeps the native popup frame stationary and resets scroll position. Opening/closing the outer panel remains a compositor operation.
+- Start/Search synchronize expansion on native popup hide and release only their own mouse-activated compact focus after closure. Preserve keyboard focus behavior and existing centering; this targets a possible residual panel focus line, not a confirmed compositor root cause.
+- Existing visual theme, desktop migration, installer, Wine and signed update policy are unchanged.
+- Native QML validation, actual Hyper-V rendering, physical brightness/audio and Wi-Fi/Bluetooth remain runtime acceptance items.
+
+---
+
+# 0.0.8-3 — Control Center slider hotfix
+
+- Give both sliders a 32px interaction target and explicit pointer capture; remove the conditional value binding that could compete with user input.
+- Update the thumb and percentage immediately while dragging, commit on release (keyboard changes are debounced), serialize writes per slider, discard pre-write status responses and read back the current device value after writes finish.
+- Keep Sound disabled if no real audio output exists. Do not simulate unsupported brightness changes. Preserve r2 visuals, backend interfaces, migration, installer and signed-update policy.
+- Native Qt pointer delivery and physical brightness/audio remain pending.
+
+---
+
+Aevorion OS 0.0.8-2 — Hybrid desktop refinement
+Reapply the chosen layout after the Plasma session is ready. Record completion only after successful verification; preserve intended settings for retry and report fallback failures.
+Use a single native rounded popup surface for Start, Search and Control Center. Adjust glass theme, top-panel opacity and spacing. Use native whole-window slide animation with the compositor&#x27;s motion settings.
+Replace missing control glyphs with bundled Aevorion icons. Put main System Settings beside Customize in Control Center.
+Read modern PowerDevil per-display brightness; fall back to legacy interface only if necessary. Reject dummy audio endpoints, disable unavailable sliders and avoid rewriting actively dragged values.
+Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
+Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
+</pre></section><p><small>Maintained by Aevorion Systems.</small></p></main></html>
