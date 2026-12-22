@@ -185,3 +185,27 @@ Description: Aevorion OS desktop integration and system applications
  Aevorion OS 0.0.8-1 — Hybrid desktop and Windows compatibility preview
  Introduces a native Plasma hybrid layout based on the approved Aevorion design: a translucent top panel that dodges windows by default, a floating bottom taskbar, and an animated glass Control Center with network, Bluetooth, media, brightness, sound, Focus and system shortcuts. Classic layout is available in Taskbar settings. Per-executable Windows compatibility profiles provide WineD3D, optional DXVK and Gamescope, virtual desktop resolution, audio latency choices, diagnostics and a legacy game preset. Active local users can check official updates without a password; active local administrators may install official signed platform updates via narrowly scoped systemd/Polkit authorization. Other administrative operations retain authentication. Offline installer, signed update verification and protected r9 ISO baseline are retained. New GUI, hardware controls, gaming fixes and update authorization require runtime validation. This is a developer preview, not a certified stable release.
 
+Package: aevorion-platform
+Version: 0.0.8-2
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1316
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.8-2_amd64.deb
+Size: 128872
+MD5sum: e6c88c9f710c7fc9ff0f8652a6d23ef7
+SHA1: d150de92128ef3a1bda901474a755b3167e9ace1
+SHA256: 735e06ae63513a1c42fe251101770f2c7668e6129cb3bb6d2f396578f72faae6
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Aevorion OS 0.0.8-2 — Hybrid desktop refinement
+ Reapply the chosen layout after the Plasma session is ready. Record completion only after successful verification; preserve intended settings for retry and report fallback failures.
+ Use a single native rounded popup surface for Start, Search and Control Center. Adjust glass theme, top-panel opacity and spacing. Use native whole-window slide animation with the compositor's motion settings.
+ Replace missing control glyphs with bundled Aevorion icons. Put main System Settings beside Customize in Control Center.
+ Read modern PowerDevil per-display brightness; fall back to legacy interface only if necessary. Reject dummy audio endpoints, disable unavailable sliders and avoid rewriting actively dragged values.
+ Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
+ Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
+
