@@ -166,3 +166,22 @@ Description: Aevorion OS desktop integration and system applications
  Settings dialogs: all four custom System Update confirmation prompts share a window-overlay-centered modal with wrapped content, responsive width and height, descriptive action buttons, consistent dimming and safe Cancel focus. Native authentication dialogs and existing update authorization remain unchanged.
  Reliability: no change to the boot assets, update worker, signed repository, package recovery or taskbar migration. Existing 0.0.7-3 installations should not require another boot-file refresh unless one is pending. Actual QML parsing, native compilation, popup placement, scaling and VM runtime behavior require validation on the Debian builder and installed test VM.
 
+Package: aevorion-platform
+Version: 0.0.8-1
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1228
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.8-1_amd64.deb
+Size: 124344
+MD5sum: 20f9dca32f174e9884ed60f0b845e6a1
+SHA1: c30dcb7a737dfaf3c9c36625b39d6eb8a6367a10
+SHA256: be0e5348eaccbb6c4d78ec1d5f3e94ddc588631e165b261b114a5b21bc3ca8c3
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Aevorion OS 0.0.8-1 — Hybrid desktop and Windows compatibility preview
+ Introduces a native Plasma hybrid layout based on the approved Aevorion design: a translucent top panel that dodges windows by default, a floating bottom taskbar, and an animated glass Control Center with network, Bluetooth, media, brightness, sound, Focus and system shortcuts. Classic layout is available in Taskbar settings. Per-executable Windows compatibility profiles provide WineD3D, optional DXVK and Gamescope, virtual desktop resolution, audio latency choices, diagnostics and a legacy game preset. Active local users can check official updates without a password; active local administrators may install official signed platform updates via narrowly scoped systemd/Polkit authorization. Other administrative operations retain authentication. Offline installer, signed update verification and protected r9 ISO baseline are retained. New GUI, hardware controls, gaming fixes and update authorization require runtime validation. This is a developer preview, not a certified stable release.
+
