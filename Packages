@@ -341,3 +341,72 @@ Description: Aevorion OS desktop integration and system applications
  Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
  Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
 
+Package: aevorion-platform
+Version: 0.0.8-6
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1696
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.8-6_amd64.deb
+Size: 140928
+MD5sum: d63447ba1f729b38f8a6414f1dde61e3
+SHA1: 8044a6a17a756799afa8722fd3fdec780dd149e5
+SHA256: 3ba237bddcf82cda28027c431a1a8b09e3180f16ecd54b5486857fd841dc1d57
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ # 0.0.8-6 — Frosted desktop and Control Center
+ .
+ - Added four coordinated native Plasma glass styles: Clear, Balanced (default), Dense and Solid. Start, Search, the floating taskbar and Control Center share the selected style. Native KWin blur is requested where supported, with higher-opacity fallback assets and rounded masks. A taskbar opacity override remains independent.
+ - Desktop glass selection is in Settings → Taskbar and is accessible from Edit Controls. Changing the style does not rebuild the panel or rearrange pinned applications. The old Aevorion glass style upgrades on sign-in; unrelated custom Plasma styles are not automatically replaced.
+ - Restructured Control Center into rounded connectivity, media, focus, workspace/display and slider modules with a compact optional quick-control row and bottom Edit Controls / System Settings actions. Keeps one native popup background and compositor blur region; independent tile-only compositor blur is not implemented.
+ - Added persisted quick-control selection and reordering using accessible up/down buttons. Default row: Appearance, Calculator, Timer and Screen capture. Night Light, Power mode and System Settings may be added. Core modules are fixed; drag-and-drop and arbitrary module resizing are not implemented.
+ - Added a session countdown timer with completion notification, native calculator and screenshot shortcuts, a light/dark color-scheme switch that leaves wallpaper unchanged, and power profile selection limited to reported profiles. Optional applications/services may require installation on existing systems; fresh ISO includes them.
+ - Refined live slider appearance while keeping r4 gesture scheduling, device detection and radio toggle/menu behavior. Moved the subpage header into the existing directional transition and kept the native popup size stable.
+ - Scoped Start/Search away from the native edge-slide animation to address the brief remaining close artifact. KWin's normal fade effects are left enabled and Control Center retains its native slide. This is a mitigation, not proof of a full compositor fix.
+ - No installer, Windows compatibility engine or signed update trust policy changes. Native QML compilation and actual desktop rendering require validation in the enhanced builder and Hyper-V/laptop. Real individual-tile blur, arbitrary resize/reorder of core controls, advanced media and privacy features remain future work.
+ .
+ ---
+ .
+ # 0.0.8-5 — Popup lifecycle and compositor compatibility
+ .
+ - Hide the native Plasma expanded-feedback edge line only for the three Aevorion applets, using a guarded binding to the Plasma 6.3 compact wrapper. The existing compact highlight follows actual popup visibility; other applets and the theme remain untouched. Preserve keyboard activation and pointer-only focus cleanup.
+ - Preload the Start/Search representations and cache the initial unfiltered catalog. Refresh on open without clearing the cached home page; reject superseded results. Remove the competing interior fade and the delayed second placement pass. Keep native centered popup anchoring.
+ - Configure Control Center popup geometry once per native window, defer motion/opacity preferences until the next opening, avoid restyling from status callbacks, and preserve the closing page rather than immediately switching it to Main.
+ - Preload actual hardware status at session startup, refresh every 15 seconds when closed and every 2.5 seconds when open, and show Loading rather than Unavailable before the first reading. Retain live-slider write guards and radio actions.
+ - Stop forcing KWin animations in Hyper-V; defer to compositor capability checks and preserve explicit overrides and reduced-motion opt-out. Native effects on physical hardware stay enabled.
+ - No theme, desktop migration, installer, Wine, or signed-update policy changes. Native QML parsing, real popup rendering and ISO/repository generation remain mandatory build/runtime checks. The actual ghosting cause remains unconfirmed.
+ .
+ ---
+ .
+ # 0.0.8-4 — Live controls and popup transitions
+ .
+ - Display and Sound now submit actual device adjustments during dragging, with a 50 ms coalescing timer, one in-flight write per slider, latest-value queuing and immediate final-value flush. Pause full status polling during pointer gestures and reconcile on completion. Audio remains unavailable without a real output. Native service/device response latency still applies.
+ - Wi-Fi and Bluetooth circular icon hit targets toggle adapter power without opening a menu; the rest of each tile opens its dedicated page. Unavailable adapters and outstanding radio operations disable power toggles. Return confirmed radio state from the existing allowlisted system helper.
+ - In-panel navigation uses an approximately 265 ms directional fade/slide, respects reduced motion, keeps the native popup frame stationary and resets scroll position. Opening/closing the outer panel remains a compositor operation.
+ - Start/Search synchronize expansion on native popup hide and release only their own mouse-activated compact focus after closure. Preserve keyboard focus behavior and existing centering; this targets a possible residual panel focus line, not a confirmed compositor root cause.
+ - Existing visual theme, desktop migration, installer, Wine and signed update policy are unchanged.
+ - Native QML validation, actual Hyper-V rendering, physical brightness/audio and Wi-Fi/Bluetooth remain runtime acceptance items.
+ .
+ ---
+ .
+ # 0.0.8-3 — Control Center slider hotfix
+ .
+ - Give both sliders a 32px interaction target and explicit pointer capture; remove the conditional value binding that could compete with user input.
+ - Update the thumb and percentage immediately while dragging, commit on release (keyboard changes are debounced), serialize writes per slider, discard pre-write status responses and read back the current device value after writes finish.
+ - Keep Sound disabled if no real audio output exists. Do not simulate unsupported brightness changes. Preserve r2 visuals, backend interfaces, migration, installer and signed-update policy.
+ - Native Qt pointer delivery and physical brightness/audio remain pending.
+ .
+ ---
+ .
+ Aevorion OS 0.0.8-2 — Hybrid desktop refinement
+ Reapply the chosen layout after the Plasma session is ready. Record completion only after successful verification; preserve intended settings for retry and report fallback failures.
+ Use a single native rounded popup surface for Start, Search and Control Center. Adjust glass theme, top-panel opacity and spacing. Use native whole-window slide animation with the compositor's motion settings.
+ Replace missing control glyphs with bundled Aevorion icons. Put main System Settings beside Customize in Control Center.
+ Read modern PowerDevil per-display brightness; fall back to legacy interface only if necessary. Reject dummy audio endpoints, disable unavailable sliders and avoid rewriting actively dragged values.
+ Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
+ Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
+
