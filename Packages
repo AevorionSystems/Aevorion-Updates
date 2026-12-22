@@ -85,6 +85,25 @@ Description: Aevorion OS desktop integration and system applications
  System Update: retains the signed repository, persistent service, repair, retry and integrity safeguards introduced in 0.0.6-2. This is the first planned in-place test using that backend. VM validation is required before claiming complete reliability.
 
 Package: aevorion-platform
+Version: 0.0.7-10
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1108
+Depends: systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.7-10_amd64.deb
+Size: 114580
+MD5sum: 5977d980515165fc2fa5e303f74ba436
+SHA1: 7501e3d57ef3427fb947d4cc01e0356106971581
+SHA256: f83b872c6eb97c3a1836bb7233b9e9494592edd30fee16ffbbdaa5bda8e38a5f
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ Aevorion OS 0.0.7-10 — Base system stability
+ Addresses future-dated APT signature errors observed during Chrome setup on an installed laptop. The browser checks signed repository metadata before downloading Chrome, attempts bounded automatic clock synchronization when timestamp errors occur, and retries once without weakening verification. Download progress is separated from the diagnostic log. Firefox is preserved unless Chrome has been successfully installed and selected as the default browser. System Update recognizes and retries the same timestamp error. Fresh ISOs include and enable systemd-timesyncd; the platform-only update uses an existing time provider without pulling unrelated packages. The new default ISO baseline is AevorionOS-0.0.7-9.iso, with verified renamed-slot metadata recovery and protected retention. Installer code, desktop design, signed EFI assets, Start and Search are unchanged. Runtime validation of Chrome, clock synchronization and the first physical hardware update is pending. No macOS-style interface changes in this release.
+
+Package: aevorion-platform
 Version: 0.0.7-2
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
