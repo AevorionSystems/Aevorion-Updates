@@ -2,11 +2,11 @@ Origin: Aevorion Systems
 Label: Aevorion OS
 Architectures: amd64 all
 Description: Aevorion OS platform updates
-Date: Tue, 22 Dec 2026 07:50:01 GMT
-Valid-Until: Mon, 22 Mar 2027 07:50:01 GMT
+Date: Tue, 22 Dec 2026 08:13:41 GMT
+Valid-Until: Mon, 22 Mar 2027 08:13:41 GMT
 SHA256:
- 0290109828f132df626ecb3c5aa5bc02049316009683a5004ca5053850c5e842            81078 Packages
- ba986af9d79d55bef05042dbef1d4ba3265fff5552f12e36abede656dee6c055            12257 Packages.gz
+ fc194372999a29afa0b3bb839f4c6471d266e415ad77ad0761cc345756ea37dc            96283 Packages
+ 0e901ad6ee86afeaa66fb65f817a3b5ff7e2b8cae8989e3c667f6877b142bb7b            14586 Packages.gz
 SHA512:
- 9de274e4103eebd3c0b83f804f7aafff5f6baafbbadf4597c87b6f78de50b28463d338282a36a9ffa4c43a9c98443276fb42992142417447d54bf3fd0d431360            81078 Packages
- 3482c5b47d36e904bf34ed4e04c3e090b7a5b07c964fa385f3a97f26d841c9f21b33a9633dfa1fd82b8dde335ff30765c2d4503256835884b24175fb5bf52132            12257 Packages.gz
+ 17acfb0e149dcdfe7495aeb681aaeec6c8fcae8eb4be6cbab2447783e6a00627a4daf6fc544d24aa5b826b667eff9ef6bac0a88895d5201315631c4a0a2e0f82            96283 Packages
+ c60c54c7676bd3bf805a9d5fe9c5ae62347c41d8df9ffe4217b54bc79699f22377fd22852885fa271c99759ace82c6c3a79a585c857cc50f6de2323c2925b32f            14586 Packages.gz

@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Release notes — 0.0.8-10 | Aevorion OS</title><style>body{margin:0;background:#101827;color:#e6edf9;font:16px/1.6 system-ui,sans-serif}main{max-width:820px;margin:60px auto;padding:0 24px}a{color:#a6c9ff}nav a{margin-right:18px}h1{font-size:2.2rem}section{padding:20px;background:#1b2940;border:1px solid #344a66;border-radius:12px;margin:16px 0}pre{white-space:pre-wrap;font:inherit}small{color:#aabbd3}</style><main><nav><a href="../index.html">Updates</a><a href="../support.html">Support</a><a href="../known-issues.html">Known issues</a></nav><h1>Release notes — 0.0.8-10</h1><section><pre># 0.0.8-10 — Control Center background flash mitigation
+
+- Hide the known native popup frame before opening, and guard both native visibility and opacity restoration.
+- Reassert rounded module blur and disable native rectangular contrast synchronously after Plasma&#x27;s maskChanged signal; retain a queued geometry pass and a reentrancy guard. Reapply on window show/expose.
+- Stop changing the native background hint when opening; explicitly remove the ScrollView&#x27;s theme background. Module opacity remains controlled by the glass preferences.
+- Expand the offscreen smoke test with a simulated native frame restoration and an unrelated-item isolation check. Actual KWin rendering remains unverified.
+- Leave Start/Search animations, Control Center layout, live sliders, toggle feedback, dependencies, signing and installer untouched.
+
+---
+
+# 0.0.8-9 — Native menu motion and responsive controls
+
+- Restore the r5 Plasma-native Start and Search popup lifecycle and native slide effect in Full motion mode. Remove the custom launcher MotionSurface and its extra clipped transition, while retaining catalog caching, centered placement and scoped native indicator suppression. Reduced/Disabled suppress the native slide; remaining compositor effects follow KDE preferences and capabilities. No forced animation override in Hyper-V.
+- Keep the compact floating Control Center and its dedicated popup motion. Remove overlapping icon fades, scale animations and active-color tweens. Use one short 75 ms hover/press overlay; show selected icons immediately.
+- Preview requested Appearance and radio power states immediately, while retaining confirmed state until the asynchronous operation finishes. Serialize requests, discard stale status replies and roll back the preview on failure. Appearance uses an explicit allowlisted light/dark request instead of toggling an uncertain backend state.
+- Re-hide the known native Control Center frame immediately if theme changes restore its opacity; coalesce native invalidation callbacks and avoid repeatedly scanning compositor shadows on every status tick. This mitigates the reported rectangular flash; compositor snapshots and actual runtime behavior remain unverified.
+- Preserve the r8 compact layout, capture workflow, media, glass styles, installer, Windows compatibility engine and signed update trust policy. No new runtime packages.
+
+---
+
+# 0.0.8-8 — Compact Control Center and clean menu motion (historical)
+
+- Use a single clipped slide for Start and Search in Full motion mode instead of simultaneously fading the content. Reduced motion retains a short fade; Disabled remains instant. Native focus loss remains managed by Plasma; compositor artifacts need runtime verification.
+- Fit Control Center&#x27;s four-column grid to its measured viewport, reduce tiles to a maximum of 68 logical pixels, reserve scrollbar space, reduce media and slider minimum sizes, and provide explicit readable footer labels. The default layout targets fitting without scroll at normal desktop sizes; optional extra rows and small displays can still scroll.
+- Animate quick-control hover, press, active background and icon changes while respecting reduced/disabled motion. Appearance now returns the confirmed color-scheme state immediately on success. This animates the tile, not the entire desktop theme.
+- Queue region capture until the Control Center popup is hidden, then use Spectacle&#x27;s background region capture with clipboard export. No separate editor should open automatically; full Spectacle remains accessible from Start. This is one native capture program, not a separate custom screenshot engine.
+- Retain r7 floating module architecture, live sliders, connection menus, glass preferences, signing trust, installer, and corrected smoke-test path. Actual QML/native rendering, capture workflow and hardware behavior require local build and runtime checks.
+
+---
+
+# 0.0.8-7 — Floating glass and menu motion
+
+- Replace the surrounding native Control Center frame with app-owned rounded modules. A guarded native Qt plugin targets only the known Plasma 6.3 popup frame and shadow, requests rounded compositor blur regions for the visible tiles, and disables those regions during animated transitions. On unsupported compositors, use more opaque tint. Unknown native frame implementations retain their native background. Submenus have a single readable glass surface.
+- Restore independent Qt Quick slide/fade reveals for Start, Search and Control Center (240/280 ms), including in software-rendered virtual environments. Explicit dismissal animates before collapse; rapid toggle reverses from the current progress. Native placement and focus-loss dismissal are retained. No forced KWin effects; the remaining artifact fix requires runtime verification.
+- Add Full, Reduced and Disabled menu motion options and a 40–100% glass opacity slider with a live tint preview alongside the four presets. Generate a user-scoped Plasma theme for custom opacity; keep pinned apps and taskbar opacity override independent. Respect the system-wide disabled animation setting. Blur strength is compositor-managed.
+- Make Bluetooth&#x27;s entire small circular tile open its device menu; the power switch lives inside it. Keep the split Wi-Fi pill interaction and existing live sliders. Improve tile alignment and enlarge Settings and Edit Controls into labeled pill buttons. Add a Focus page with timed Do Not Disturb choices.
+- Add drag-handle reordering for enabled optional quick controls, with arrow controls retained for keyboard use. Core modules remain fixed and tile resizing is not yet implemented.
+- Add audio output selection using real Pulse-compatible sinks (dummy outputs excluded), and improved media information using playerctl/MPRIS when available: playing source, track/artist, safe locally cached artwork and progress. Include the small tools in fresh enhanced images; existing installations may need optional recommended packages. Output selection changes the default sink, not necessarily already playing streams.
+- Add an offscreen Qt Quick import/motion smoke test and native module dependency checks to the builder. Preserve the offline installer, Wine compatibility engine, trusted signing key and protected 0.0.7-9 ISO. Native QML/C++ compilation and actual compositor behavior still require verification; no guarantee of artifact-free rendering until Hyper-V/laptop acceptance.
+
+---
+
+# 0.0.8-6 — Frosted desktop and Control Center
+
+- Added four coordinated native Plasma glass styles: Clear, Balanced (default), Dense and Solid. Start, Search, the floating taskbar and Control Center share the selected style. Native KWin blur is requested where supported, with higher-opacity fallback assets and rounded masks. A taskbar opacity override remains independent.
+- Desktop glass selection is in Settings → Taskbar and is accessible from Edit Controls. Changing the style does not rebuild the panel or rearrange pinned applications. The old Aevorion glass style upgrades on sign-in; unrelated custom Plasma styles are not automatically replaced.
+- Restructured Control Center into rounded connectivity, media, focus, workspace/display and slider modules with a compact optional quick-control row and bottom Edit Controls / System Settings actions. Keeps one native popup background and compositor blur region; independent tile-only compositor blur is not implemented.
+- Added persisted quick-control selection and reordering using accessible up/down buttons. Default row: Appearance, Calculator, Timer and Screen capture. Night Light, Power mode and System Settings may be added. Core modules are fixed; drag-and-drop and arbitrary module resizing are not implemented.
+- Added a session countdown timer with completion notification, native calculator and screenshot shortcuts, a light/dark color-scheme switch that leaves wallpaper unchanged, and power profile selection limited to reported profiles. Optional applications/services may require installation on existing systems; fresh ISO includes them.
+- Refined live slider appearance while keeping r4 gesture scheduling, device detection and radio toggle/menu behavior. Moved the subpage header into the existing directional transition and kept the native popup size stable.
+- Scoped Start/Search away from the native edge-slide animation to address the brief remaining close artifact. KWin&#x27;s normal fade effects are left enabled and Control Center retains its native slide. This is a mitigation, not proof of a full compositor fix.
+- No installer, Windows compatibility engine or signed update trust policy changes. Native QML compilation and actual desktop rendering require validation in the enhanced builder and Hyper-V/laptop. Real individual-tile blur, arbitrary resize/reorder of core controls, advanced media and privacy features remain future work.
+
+---
+
+# 0.0.8-5 — Popup lifecycle and compositor compatibility
+
+- Hide the native Plasma expanded-feedback edge line only for the three Aevorion applets, using a guarded binding to the Plasma 6.3 compact wrapper. The existing compact highlight follows actual popup visibility; other applets and the theme remain untouched. Preserve keyboard activation and pointer-only focus cleanup.
+- Preload the Start/Search representations and cache the initial unfiltered catalog. Refresh on open without clearing the cached home page; reject superseded results. Remove the competing interior fade and the delayed second placement pass. Keep native centered popup anchoring.
+- Configure Control Center popup geometry once per native window, defer motion/opacity preferences until the next opening, avoid restyling from status callbacks, and preserve the closing page rather than immediately switching it to Main.
+- Preload actual hardware status at session startup, refresh every 15 seconds when closed and every 2.5 seconds when open, and show Loading rather than Unavailable before the first reading. Retain live-slider write guards and radio actions.
+- Stop forcing KWin animations in Hyper-V; defer to compositor capability checks and preserve explicit overrides and reduced-motion opt-out. Native effects on physical hardware stay enabled.
+- No theme, desktop migration, installer, Wine, or signed-update policy changes. Native QML parsing, real popup rendering and ISO/repository generation remain mandatory build/runtime checks. The actual ghosting cause remains unconfirmed.
+
+---
+
+# 0.0.8-4 — Live controls and popup transitions
+
+- Display and Sound now submit actual device adjustments during dragging, with a 50 ms coalescing timer, one in-flight write per slider, latest-value queuing and immediate final-value flush. Pause full status polling during pointer gestures and reconcile on completion. Audio remains unavailable without a real output. Native service/device response latency still applies.
+- Wi-Fi and Bluetooth circular icon hit targets toggle adapter power without opening a menu; the rest of each tile opens its dedicated page. Unavailable adapters and outstanding radio operations disable power toggles. Return confirmed radio state from the existing allowlisted system helper.
+- In-panel navigation uses an approximately 265 ms directional fade/slide, respects reduced motion, keeps the native popup frame stationary and resets scroll position. Opening/closing the outer panel remains a compositor operation.
+- Start/Search synchronize expansion on native popup hide and release only their own mouse-activated compact focus after closure. Preserve keyboard focus behavior and existing centering; this targets a possible residual panel focus line, not a confirmed compositor root cause.
+- Existing visual theme, desktop migration, installer, Wine and signed update policy are unchanged.
+- Native QML validation, actual Hyper-V rendering, physical brightness/audio and Wi-Fi/Bluetooth remain runtime acceptance items.
+
+---
+
+# 0.0.8-3 — Control Center slider hotfix
+
+- Give both sliders a 32px interaction target and explicit pointer capture; remove the conditional value binding that could compete with user input.
+- Update the thumb and percentage immediately while dragging, commit on release (keyboard changes are debounced), serialize writes per slider, discard pre-write status responses and read back the current device value after writes finish.
+- Keep Sound disabled if no real audio output exists. Do not simulate unsupported brightness changes. Preserve r2 visuals, backend interfaces, migration, installer and signed-update policy.
+- Native Qt pointer delivery and physical brightness/audio remain pending.
+
+---
+
+Aevorion OS 0.0.8-2 — Hybrid desktop refinement
+Reapply the chosen layout after the Plasma session is ready. Record completion only after successful verification; preserve intended settings for retry and report fallback failures.
+Use a single native rounded popup surface for Start, Search and Control Center. Adjust glass theme, top-panel opacity and spacing. Use native whole-window slide animation with the compositor&#x27;s motion settings.
+Replace missing control glyphs with bundled Aevorion icons. Put main System Settings beside Customize in Control Center.
+Read modern PowerDevil per-display brightness; fall back to legacy interface only if necessary. Reject dummy audio endpoints, disable unavailable sliders and avoid rewriting actively dragged values.
+Add Wi-Fi and Bluetooth pages, network scan, connect/disconnect and device pairing through native session services. Credentials and pairing confirmations are handled by the system agents. Native network/Bluetooth applets remain accessible in tray overflow as a fallback. Hide duplicate brightness, volume, network and Bluetooth icons on the hybrid top panel by default; use the unified network shortcut beside Control Center. Horizontal date/time. Preserve unrelated tray preferences.
+Existing installer, signing/authentication and Wine compatibility engine unchanged. No additional large runtimes bundled. Physical hardware, native visual behavior, secret-agent prompts, QML parsing and ISO compilation require actual testing.
+</pre></section><p><small>Maintained by Aevorion Systems.</small></p></main></html>
