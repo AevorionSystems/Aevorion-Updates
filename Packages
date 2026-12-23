@@ -1076,3 +1076,123 @@ Description: Aevorion OS desktop integration and system applications
  - File Explorer: selected tab outlined in blue with rounded corners and location icon/tooltip; clearer folder navigation, address path menu, active Home filters, wider location column, details/large-icon views, hidden files toggle, properties, favorite removal, context menus, keyboard navigation. Preserve safe no-overwrite file operations and Dolphin fallback. Explorer remains a preview; thumbnails, full gallery, network browsing, cut/move and advanced transfer UI remain work in progress.
  - Preserve the protected r11 ISO baseline, existing offline installer, Control Center and Start/Search. No website or VPS changes. Test only new/affected functionality in Hyper-V before publishing. PyQt6/native Qt runtime validation and real VPS-to-installed-OS delivery remain required.
 
+Package: aevorion-platform
+Version: 0.0.9-3
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1900
+Depends: libkf6windowsystem6, systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.9-3_amd64.deb
+Size: 175388
+MD5sum: 4d90cf4574b0dae6ba36944b14b62059
+SHA1: b91b5cde0956d035615ee83cc46e96500c77b8dd
+SHA256: 6ca3e8d3568f505efabd02163a1882cbda648ab672e1f36f6a5d8fc11f27ec72
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ # 0.0.9-3 — Navigation & Productivity Corrections
+ .
+ - Replace shared sidebar selection/hover styling with a fixed-height, clipped item delegate. Highlight and hover occupy only their own row; use the same geometry in Task Manager and File Explorer. Add live performance sidebar sparklines.
+ - Draw Explorer tabs explicitly rather than layering KDE focus decoration and stylesheet borders. The active tab has a single rounded blue outline from initial launch through new/close/switch tab operations; keyboard focus changes outline thickness rather than drawing an underline. Preserve native tab close buttons and tab navigation.
+ - Improve Explorer Home selection, column sizing, context actions, active Recent/Favorites and hidden-files controls. Keep Dolphin available and leave existing file-operation safeguards intact.
+ - Identify native productivity apps through their installed launchers even when Linux truncates process names, show friendly known application names/icons, exclude desktop shell processes from Apps, improve search and predictable process order, improve resource column sizing. Persist observed app CPU time with friendly names; hide legacy shell history entries rather than deleting them.
+ - Add session-owner filtering with an optional service-account view, clearer startup eligibility/status and service status labels, mini performance graphs, network receive/send rates and improved numeric table layout/selection. Continue reporting only available metrics; no privileged service management or fabricated telemetry.
+ - Retain signed website-first updater and GitHub fallback unchanged. Use this revision as the first real website update test after installing r2. Preserve the r11 baseline, Control Center, Start/Search and offline installer.
+ .
+ ## Build
+ .
+ ```bash
+ cd ~/DesktopOS
+ unzip -o /mnt/e/DesktopOS/Aevorion-v0.0.9-BuildFix-r3.zip
+ cd Aevorion-v0.0.9-r3-Source
+ export GPG_TTY=$(tty)
+ bash build-local.sh package
+ bash build-local.sh website-bundle
+ ```
+ .
+ For an ISO, use `enhanced` instead of `package` and pass the exact tested r3 ISO to `website-bundle`. Publish the signed bundle through the website admin dashboard; keep the signed GitHub repository available. Test the website path with a VM checkpoint before publishing a general release. Native Qt runtime validation is required in the WSL build.
+ .
+ ---
+ .
+ # 0.0.9-2 — Website Updates & Desktop Productivity
+ .
+ - Introduce the website-first update transport for the development channel. Use the v1.5 website API, locally pinned origin and existing trusted GPG key. Verify detached manifest signature, version, channel, architecture, expiry, archive length and SHA-256; extract only the signed flat APT repository with bounded ZIP contents. Verify signed repository and packages again, then install the exact approved package through APT with the existing simulation, recovery, authorization and restart flow. No arbitrary scripts are executed from ZIPs. Resume interrupted downloads using HTTP Range; show bytes, speed, estimated seconds, source and stage. Fall back to the existing signed GitHub repository on availability failures; authentication failures stop the update. A different candidate must be reviewed before installation. No downgrade or replacement signing key. Existing timer/pause/auto-download semantics retained.
+ - Add `bash build-local.sh website-bundle [tested.iso]` after successful signed repository staging. Produces manifest.json, manifest.json.sig, update.zip and optional aevorion.iso in dist/website-0.0.9-2. Website owner uploads, verifies and publishes. Do not upload the source ZIP as a system update. Keep GitHub signed metadata current for emergency recovery.
+ - Task Manager: separate Apps, Background processes and collapsed System processes with expandable same-name groups, individual PID termination confirmation, resource headers and cleaner heatmaps. Preserve scroll position/selection during sampling. Live sidebar metrics, CPU model/frequency/uptime/logical processors, supported kernel GPU and NVIDIA telemetry, exclude optical devices from disk graphs. Persist locally observed app CPU time across launches (only while Task Manager is open). Enable/disable ordinary XDG startup entries via per-user overrides; protect desktop components. Services refresh periodically and remain read-only; process network usage and unsupported GPU metrics are not fabricated.
+ - File Explorer: selected tab outlined in blue with rounded corners and location icon/tooltip; clearer folder navigation, address path menu, active Home filters, wider location column, details/large-icon views, hidden files toggle, properties, favorite removal, context menus, keyboard navigation. Preserve safe no-overwrite file operations and Dolphin fallback. Explorer remains a preview; thumbnails, full gallery, network browsing, cut/move and advanced transfer UI remain work in progress.
+ - Preserve the protected r11 ISO baseline, existing offline installer, Control Center and Start/Search. No website or VPS changes. Test only new/affected functionality in Hyper-V before publishing. PyQt6/native Qt runtime validation and real VPS-to-installed-OS delivery remain required.
+
+Package: aevorion-platform
+Version: 0.0.9-4
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1896
+Depends: libkf6windowsystem6, systemsettings, dolphin, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.9-4_amd64.deb
+Size: 172108
+MD5sum: 9817abb9402eb7dfc600362564856fd0
+SHA1: faf4da7a5e6a63f543a7674de14696a6ad00aa7c
+SHA256: db3980b5c763986c3ac05bb0af133a040ef6d316b276e1c4ccf9353716254de2
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.9-4 — Update Delivery & Release Notes
+ .
+ • Clearer release notes focused on the current update.
+ • Improved connection error messages when checking for or downloading updates.
+ • Improved compatibility with website security checks and signed GitHub fallback when the website is unavailable.
+ • Support for updated release descriptions without changing signed update files.
+
+Package: aevorion-platform
+Version: 0.0.9-5
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1916
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.9-5_amd64.deb
+Size: 174104
+MD5sum: acc4c63867ef7bc76bf600345fc25d9b
+SHA1: 3122bf859154391156819721a103422c60287dfb
+SHA256: f2b4fe9ceeea6c3039e43fbd4fe43b6718865c2337b3332df15a31553981ee5f
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.9-5 — Desktop Productivity & Release Maintenance
+ .
+ - File Explorer is now the default local file manager, with a compact tab strip that expands, shrinks and scrolls as needed.
+ - Task Manager replaces the former system monitor in the desktop launchers and has a cleaner Performance page with readable CPU statistics and corrected mini graphs.
+ - Improved desktop application integration and open-file-location handling.
+
+Package: aevorion-platform
+Version: 0.0.9-6
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 1940
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.9-6_amd64.deb
+Size: 179524
+MD5sum: 75eff14b454ec663eadb87abd0498ede
+SHA1: f3f40e3fa3180325fd5b1284cdcccc808af10d83
+SHA256: 7ad913708b057f82857104cc5a0e3db2c6ded22d27772cf9e9694de50e3feffa
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.9-6 — Hardware Monitoring & Tab Navigation
+ .
+ - Redesigned Task Manager's Memory, Disk, Network and GPU Performance pages, with clearer charts and hardware information.
+ - Added broader GPU discovery for integrated, dedicated and virtual graphics. Available driver telemetry is shown without hiding graphics adapters that cannot report utilization.
+ - Improved storage and network graphs with separate read/write and receive/send measurements.
+ - Fixed File Explorer tab overflow navigation so arrows appear when the tab strip runs out of space.
+

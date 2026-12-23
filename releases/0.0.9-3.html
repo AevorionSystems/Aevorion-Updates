@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Release notes — 0.0.9-3 | Aevorion OS</title><style>body{margin:0;background:#101827;color:#e6edf9;font:16px/1.6 system-ui,sans-serif}main{max-width:820px;margin:60px auto;padding:0 24px}a{color:#a6c9ff}nav a{margin-right:18px}h1{font-size:2.2rem}section{padding:20px;background:#1b2940;border:1px solid #344a66;border-radius:12px;margin:16px 0}pre{white-space:pre-wrap;font:inherit}small{color:#aabbd3}</style><main><nav><a href="../index.html">Updates</a><a href="../support.html">Support</a><a href="../known-issues.html">Known issues</a></nav><h1>Release notes — 0.0.9-3</h1><section><pre># 0.0.9-3 — Navigation &amp; Productivity Corrections
+
+- Replace shared sidebar selection/hover styling with a fixed-height, clipped item delegate. Highlight and hover occupy only their own row; use the same geometry in Task Manager and File Explorer. Add live performance sidebar sparklines.
+- Draw Explorer tabs explicitly rather than layering KDE focus decoration and stylesheet borders. The active tab has a single rounded blue outline from initial launch through new/close/switch tab operations; keyboard focus changes outline thickness rather than drawing an underline. Preserve native tab close buttons and tab navigation.
+- Improve Explorer Home selection, column sizing, context actions, active Recent/Favorites and hidden-files controls. Keep Dolphin available and leave existing file-operation safeguards intact.
+- Identify native productivity apps through their installed launchers even when Linux truncates process names, show friendly known application names/icons, exclude desktop shell processes from Apps, improve search and predictable process order, improve resource column sizing. Persist observed app CPU time with friendly names; hide legacy shell history entries rather than deleting them.
+- Add session-owner filtering with an optional service-account view, clearer startup eligibility/status and service status labels, mini performance graphs, network receive/send rates and improved numeric table layout/selection. Continue reporting only available metrics; no privileged service management or fabricated telemetry.
+- Retain signed website-first updater and GitHub fallback unchanged. Use this revision as the first real website update test after installing r2. Preserve the r11 baseline, Control Center, Start/Search and offline installer.
+
+## Build
+
+```bash
+cd ~/DesktopOS
+unzip -o /mnt/e/DesktopOS/Aevorion-v0.0.9-BuildFix-r3.zip
+cd Aevorion-v0.0.9-r3-Source
+export GPG_TTY=$(tty)
+bash build-local.sh package
+bash build-local.sh website-bundle
+```
+
+For an ISO, use `enhanced` instead of `package` and pass the exact tested r3 ISO to `website-bundle`. Publish the signed bundle through the website admin dashboard; keep the signed GitHub repository available. Test the website path with a VM checkpoint before publishing a general release. Native Qt runtime validation is required in the WSL build.
+
+---
+
+# 0.0.9-2 — Website Updates &amp; Desktop Productivity
+
+- Introduce the website-first update transport for the development channel. Use the v1.5 website API, locally pinned origin and existing trusted GPG key. Verify detached manifest signature, version, channel, architecture, expiry, archive length and SHA-256; extract only the signed flat APT repository with bounded ZIP contents. Verify signed repository and packages again, then install the exact approved package through APT with the existing simulation, recovery, authorization and restart flow. No arbitrary scripts are executed from ZIPs. Resume interrupted downloads using HTTP Range; show bytes, speed, estimated seconds, source and stage. Fall back to the existing signed GitHub repository on availability failures; authentication failures stop the update. A different candidate must be reviewed before installation. No downgrade or replacement signing key. Existing timer/pause/auto-download semantics retained.
+- Add `bash build-local.sh website-bundle [tested.iso]` after successful signed repository staging. Produces manifest.json, manifest.json.sig, update.zip and optional aevorion.iso in dist/website-0.0.9-2. Website owner uploads, verifies and publishes. Do not upload the source ZIP as a system update. Keep GitHub signed metadata current for emergency recovery.
+- Task Manager: separate Apps, Background processes and collapsed System processes with expandable same-name groups, individual PID termination confirmation, resource headers and cleaner heatmaps. Preserve scroll position/selection during sampling. Live sidebar metrics, CPU model/frequency/uptime/logical processors, supported kernel GPU and NVIDIA telemetry, exclude optical devices from disk graphs. Persist locally observed app CPU time across launches (only while Task Manager is open). Enable/disable ordinary XDG startup entries via per-user overrides; protect desktop components. Services refresh periodically and remain read-only; process network usage and unsupported GPU metrics are not fabricated.
+- File Explorer: selected tab outlined in blue with rounded corners and location icon/tooltip; clearer folder navigation, address path menu, active Home filters, wider location column, details/large-icon views, hidden files toggle, properties, favorite removal, context menus, keyboard navigation. Preserve safe no-overwrite file operations and Dolphin fallback. Explorer remains a preview; thumbnails, full gallery, network browsing, cut/move and advanced transfer UI remain work in progress.
+- Preserve the protected r11 ISO baseline, existing offline installer, Control Center and Start/Search. No website or VPS changes. Test only new/affected functionality in Hyper-V before publishing. PyQt6/native Qt runtime validation and real VPS-to-installed-OS delivery remain required.
+</pre></section><p><small>Maintained by Aevorion Systems.</small></p></main></html>
