@@ -1196,3 +1196,29 @@ Description: Aevorion OS desktop integration and system applications
  - Improved storage and network graphs with separate read/write and receive/send measurements.
  - Fixed File Explorer tab overflow navigation so arrows appear when the tab strip runs out of space.
 
+Package: aevorion-platform
+Version: 0.0.9-7
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2196
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.9-7_amd64.deb
+Size: 186764
+MD5sum: f5835eff552116884e565a6b0ac31522
+SHA1: b3f8d9d00e082767a6d4e6b36ba9ecdc1440b98e
+SHA256: 8143cad0083d30e51e03715295dbb7b74e3ec9bb3d5dcf375027bc69234f7dc8
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.9-7 — Hardware Compatibility, Appearance & Navigation Polish
+ .
+ - Improved Task Manager GPU monitoring with additional Intel engine counters, broader DRM client telemetry and hardware sensor readings when available.
+ - Simplified GPU Performance pages to show only supported graphs and statistics, while keeping detected graphics adapters visible.
+ - Added Wi-Fi connection details, signal information and wireless link speeds when reported by the adapter.
+ - Added smooth File Explorer tab scrolling with support for reduced-motion preferences.
+ - Added consistent light and dark appearance across Task Manager, File Explorer, Control Center and Aevorion system utilities, with clearer text, icons and graphs.
+ - Improved release build efficiency by reusing verified installed dependencies rather than copying an entire package foundation for every new ISO.
+
