@@ -1222,3 +1222,29 @@ Description: Aevorion OS desktop integration and system applications
  - Added consistent light and dark appearance across Task Manager, File Explorer, Control Center and Aevorion system utilities, with clearer text, icons and graphs.
  - Improved release build efficiency by reusing verified installed dependencies rather than copying an entire package foundation for every new ISO.
 
+Package: aevorion-platform
+Version: 0.0.9-8
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2216
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.9-8_amd64.deb
+Size: 191648
+MD5sum: 6c3e8b450620f5957e583a457faca9cf
+SHA1: 78fa33c31d9423747a4f05879dce09a71d203259
+SHA256: 33b3669801203d8896032b0d97af2d90da80afe404a76925b9b55f2b93005de3
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.9-8 — Windows Compatibility & Runtime Overhaul
+ .
+ - Restored the Control Center’s tinted glass appearance in both system themes while retaining adjustable transparency and readable controls.
+ - Improved automatic Windows graphics selection using executable import hints and hardware Vulkan capability checks, with conservative WineD3D fallback.
+ - Added optional Proton integration through umu, separate application environments and user-approved Windows runtime component installation.
+ - Improved fullscreen and borderless display options with separate game/output resolutions, scaling choices and per-application audio latency profiles.
+ - Reorganized the Windows Compatibility Center into Applications, Compatibility, Runtimes and Diagnostics, with installed-app discovery, dependency suggestions, clearer launch logs and manual safe-retry settings.
+ - Improved File Explorer EXE/MSI routing and Windows shortcut artwork when optional icon tools are available, while retaining trusted-launch confirmation.
+
