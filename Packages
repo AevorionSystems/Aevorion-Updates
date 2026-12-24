@@ -97,6 +97,48 @@ Description: Aevorion OS desktop integration and system applications
  - On-access scanning has file size and engine limits, excludes privileged processes, and allows access on scanning errors; it is not whole-device protection. Outbound and forwarded traffic are not filtered by this firewall. Both new protection services require activation and real-device validation.
 
 Package: aevorion-platform
+Version: 0.0.10-5
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2444
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-5_amd64.deb
+Size: 215748
+MD5sum: e1fa52f8228c539a01c58e054822c747
+SHA1: e62105ab65ed2e5586d2b51ec7c8d74d93baf167
+SHA256: d37f0f093ab51e3f10964c5f3f081308140f6e8e7c183abef377a62f7ef67724
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-5 — Security Provisioning, Software Updates & Build Reliability
+ .
+ Adds automatic security prerequisite provisioning on installed systems and includes required packages in installation media. Adds a separate maintenance interface for Chrome and Debian security updates, with administrator-controlled automatic updates. Preserves the independently signed Aevorion update channel. Renames the Konsole launcher to Terminal and improves file manager and file chooser integration. Adds early GPG signing verification, verified ISO reuse after interrupted publication, update-only and local ISO workflows, incremental native compilation and build timings. File chooser integration uses the KDE portal where supported; a fully custom system-wide file chooser is not included. Live service, boot and desktop validation remain required.
+
+Package: aevorion-platform
+Version: 0.0.10-6
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2468
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-6_amd64.deb
+Size: 219372
+MD5sum: b852fd1b145eb476db69856198639aae
+SHA1: cfaef0560e70d36a2c52aa5d5ba46425ffccb4cf
+SHA256: 9b7b33c6c4ab527acee6a75fa4789d6888db47b5a1de6ea6196abe320c18821e
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-6 — Desktop Reliability & Security Scan Improvements
+ .
+ Repairs the Terminal launch command and refreshes the managed desktop entry. Adds bounded on-demand antivirus scans with live engine feedback, elapsed time and cancellation; quick scan focuses on Downloads and Desktop. Adds an Aevorion-themed local file chooser portal for supported Open and Save requests while retaining KDE for complex or unsupported requests. Improves Software Update confirmation sizing and uses native desktop notifications. Retains Chrome and Debian security maintenance, firewall settings and signed update/ISO build workflows. Physical-device, live ClamAV and portal testing are required before publication.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
