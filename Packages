@@ -73,6 +73,30 @@ Description: Aevorion OS desktop integration and system applications
  - This is initial on-demand protection, not continuous on-access protection, a sandbox, or a complete antivirus suite. Gaming fixes still require hardware testing.
 
 Package: aevorion-platform
+Version: 0.0.10-4
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2368
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-4_amd64.deb
+Size: 209768
+MD5sum: 63a86b42c2b78d6f866ff9953e3dea39
+SHA1: 944549e02393fd8f860a285022005af8c23a644f
+SHA256: 640190f18b658cfbe1d3c87bc08b9845f656215c4928c761ab6c6569feed0e68
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-4 — Real-Time Protection & Firewall Management
+ .
+ - Expanded Aevorion Security with administrator-controlled ClamAV on-access scanning for the selected local account’s Downloads folder. Choose notification-only monitoring or blocking of detected files, and review service events.
+ - Added an opt-in IPv4/IPv6 inbound firewall with editable TCP and UDP allowed ports, persistent settings and live table verification. Aevorion uses a dedicated nftables table and refuses to override other detected firewall managers.
+ - Retained local on-demand scans, launcher scanning, quarantine, and Windows compatibility improvements.
+ - On-access scanning has file size and engine limits, excludes privileged processes, and allows access on scanning errors; it is not whole-device protection. Outbound and forwarded traffic are not filtered by this firewall. Both new protection services require activation and real-device validation.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
