@@ -1,4 +1,27 @@
 Package: aevorion-platform
+Version: 0.0.10-1
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2264
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-1_amd64.deb
+Size: 196576
+MD5sum: 3dc730cf10ae52760273c31ce6815809
+SHA1: 9c398524b9221051366e75d154ab3ab2fc80c5aa
+SHA256: 96b1df6ce9ecaf4571055f70820bc0b511e0bada2dfb6ecbdfba2bf8faf1754b
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-1 — Windows Runtime & Fingerprint Foundations
+ .
+ - Added import-based Windows runtime recommendations with confirmed, per-application component installation.
+ - Added local Proton runtime discovery and optional Gamescope frame limits for per-game profiles.
+ - Added fingerprint reader detection, a Settings entry for native KDE fingerprint enrollment, and a local fingerprint verification action. Fingerprint login and lock-screen authentication are not enabled by this preview.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
