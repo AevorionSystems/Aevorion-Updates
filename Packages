@@ -22,6 +22,57 @@ Description: Aevorion OS desktop integration and system applications
  - Added fingerprint reader detection, a Settings entry for native KDE fingerprint enrollment, and a local fingerprint verification action. Fingerprint login and lock-screen authentication are not enabled by this preview.
 
 Package: aevorion-platform
+Version: 0.0.10-2
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2272
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-2_amd64.deb
+Size: 198388
+MD5sum: a331fd64fb13904ed4f467581ea6a2cf
+SHA1: cf665698d57c9916afaadec1ed56a3298fda6c54
+SHA256: 5b17bc32947ab7f92c73c6f9921f75c08e2147fb1ad12d938a8b596d135c06cd
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-2 — Legacy Windows Compatibility & Launch Reliability
+ .
+ - Expanded executable dependency detection to include uncompressed embedded Windows PE images, helping identify legacy DirectDraw and DirectSound runtimes.
+ - Improved Wine virtual-desktop launch handling for Unix file paths and added a conservative legacy-game preset with buffered audio and WineD3D.
+ - Preserved selected applications across library refreshes and automatically cleared incompatible Gamescope frame limits when switching display modes.
+ - Expanded launch-failure logs and graphics diagnostics with session type and 32-bit package checks.
+ - Added an optional, reversible KWin Wayland direct-scanout diagnostic for investigating fullscreen freezes. Reboot required; disabled by default.
+ - Existing profiles, fingerprint functionality and signed update infrastructure remain intact. Gaming improvements require physical hardware validation; this release does not claim that reported game freezing or audio issues are resolved.
+
+Package: aevorion-platform
+Version: 0.0.10-3
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2332
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-3_amd64.deb
+Size: 205156
+MD5sum: b8e6a709d41b24d7dea8e6c1596b330c
+SHA1: 205eb5339916f0f748f5b1e024326cb7070a870c
+SHA256: d5bc7b7745289fae54122c85f9fcb35f3484120418374d72338a76762291e0b2
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-3 — Aevorion Security & Legacy Windows Compatibility
+ .
+ - Introduced Aevorion Security, a native desktop dashboard with local ClamAV scanning, quick, personal-files and custom scans, definition status, local scan history, and explicitly confirmed user-file quarantine and restore.
+ - Added EXE and MSI pre-launch signature scanning in the Windows Compatibility Center and File Explorer scan integration. Detected threats and incomplete checks stop scanned launches; unavailable initial definitions require explicit consent before an unscanned launch.
+ - Included ClamAV and FreshClam in new ISO builds. Existing installations can install the engine through the Security application with administrator approval.
+ - Retained the preceding revision's embedded PE dependency detection, legacy WineD3D profile, virtual desktop fixes, buffered audio, optional KWin diagnostic, and improved launcher diagnostics.
+ - This is initial on-demand protection, not continuous on-access protection, a sandbox, or a complete antivirus suite. Gaming fixes still require hardware testing.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
