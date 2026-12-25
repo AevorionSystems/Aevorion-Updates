@@ -139,6 +139,27 @@ Description: Aevorion OS desktop integration and system applications
  Repairs the Terminal launch command and refreshes the managed desktop entry. Adds bounded on-demand antivirus scans with live engine feedback, elapsed time and cancellation; quick scan focuses on Downloads and Desktop. Adds an Aevorion-themed local file chooser portal for supported Open and Save requests while retaining KDE for complex or unsupported requests. Improves Software Update confirmation sizing and uses native desktop notifications. Retains Chrome and Debian security maintenance, firewall settings and signed update/ISO build workflows. Physical-device, live ClamAV and portal testing are required before publication.
 
 Package: aevorion-platform
+Version: 0.0.10-7
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2500
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.10-7_amd64.deb
+Size: 224932
+MD5sum: 8ab456c4aaa4837aca85a8841b89c3b6
+SHA1: c3dc0ec609e7505f10c79f5c65e8b948688fe908
+SHA256: 19fc47e70fa3e3fb0a99aaa8bf30246a01fe0fd2254d5ff8551d96c425ff177b
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.10-7 — Desktop Integration & Archive Support
+ .
+ Adds archive browsing, extraction and compression directly to Aevorion File Explorer. Open ZIP, 7z, RAR and TAR archives, including common compressed TAR formats; extract to the selected location or a new folder, and create ZIP, 7z and TAR archives. Archive operations provide live activity and cancellation, protect existing files from overwriting, and reject unsafe paths, links and special files. Password entry is available where the archive engine supports encryption. Improves the Chrome and automatic security updates window with a taller, screen-aware scrollable layout to prevent clipped status text. Existing signed update, security and desktop functionality is retained.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
