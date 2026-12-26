@@ -287,6 +287,56 @@ Description: Aevorion OS desktop integration and system applications
  Adds independent hybrid top-bar height, opacity and visibility preferences with Always visible as the default; top-bar-only changes do not rebuild the bottom dock. Start and Search gain top-bar pin/unpin, taskbar unpin and desktop shortcut creation. File Explorer adds previewed numbered bulk rename for regular files, guarded session-only undo and on-demand storage information. Settings exposes native window behavior and keyboard shortcut configuration. A custom Clipboard settings window provides privacy, history-size, image and selection preferences and opens the existing native clipboard history. Fresh users receive nonpersistent clipboard history defaults. Task Manager adds process-group sorting by name, CPU, memory and disk I/O. Retains r5 notification fallback, standard Recycle Bin, direct Windows launching and deferred release signing. Custom notification UI, new desktop menu, custom snap layout overlay and native lock-screen button repair are not included. Actual Plasma and Qt desktop behavior requires guest validation.
 
 Package: aevorion-platform
+Version: 0.0.11-7
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2760
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-7_amd64.deb
+Size: 248776
+MD5sum: e6f57c9da01a2a41d541d714c026c529
+SHA1: c6f21f8e096c9b0ea54d9086f8d96bd842c69e2c
+SHA256: ec14bf26cf9968d4ce0d05d7d581d6f802915b6dee8737dc71de8b159b5205c5
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-7 — Desktop Experience Finalization (extended candidate)
+ .
+ Adds a Desktop Preferences window with Folder View icon sizing, sorting, alignment, arrangement, locking and thumbnail controls; optional Aevorion notification history with application grouping, timed Do Not Disturb and explicit top-bar add/remove actions; bounded read-only personal folder storage estimates; links to system accessibility, display, power and sound controls; searchable text clipboard history with an alternate shortcut offer; optional quadrant snap shortcuts using the existing window manager; a Screen Capture mode selector; SMB access through the native network handler; and installer-created Windows shortcut display names. Preserves the existing panel recovery configuration, native notification tray, Recycle Bin and signed release workflow.
+ .
+ The optional custom notification bell does not replace native toasts, and window snapping is keyboard-based, not a hover-to-maximize overlay. Native lock-screen authentication, fullscreen-only visibility, desktop context menu replacement and several broader roadmap features remain unchanged. Actual guest rendering, shortcut registration and backend integration require validation before publication.
+
+Package: aevorion-platform
+Version: 0.0.11-8
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2908
+Depends: libplasma6, libkf6configcore6, libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-8_amd64.deb
+Size: 269976
+MD5sum: 168595e4af3c235b1987e938202ed97c
+SHA1: 99d673635a4a90b8eb15746a0b2066d0b92e43b9
+SHA256: c3ef6efdf250304e66091d55253e04e03f44355b520a4330b7c9a3e106740a52
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-8 — Desktop Integration & Release Reliability
+ .
+ Unifies the Aevorion notification bell while preserving native notification delivery. Print Screen and Control Center open Aevorion Screen Capture with a capture-mode selector, preview, copy and PNG saving.
+ .
+ Clipboard history combines recent text, supported native PNG images and explicit text/image pins in a searchable interface, with a guarded Super+V migration. Optional Aevorion Snap Layouts adds six placements in the window menu and a Meta+Z shortcut. A selectable desktop right-click menu adds Aevorion shortcuts alongside native folder actions. An optional fullscreen top-bar script restores the always-visible setting after fullscreen exits. Installed Apps can discover Start shortcuts and remove confirmed missing managed shortcuts without uninstalling applications.
+ .
+ Release preparation includes source timestamp normalization, extended-source cleanup compatibility and optional automatic delta transfer of the signed ISO and update bundle. Publication remains manual.
+ .
+ Development candidate: native compilation, desktop runtime, ISO installation and the signed upgrade require validation. Opt-in native notification styling and lock-screen secondary-action relocation tools, plus a source-only Breeze hover experiment, are included for isolated VM testing. They are not enabled by default; a dedicated graphical hover layout picker and a confirmed lock-screen authentication fix are not yet available. Large or unsupported clipboard formats remain available through native history where supported.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
