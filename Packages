@@ -337,6 +337,29 @@ Description: Aevorion OS desktop integration and system applications
  Development candidate: native compilation, desktop runtime, ISO installation and the signed upgrade require validation. Opt-in native notification styling and lock-screen secondary-action relocation tools, plus a source-only Breeze hover experiment, are included for isolated VM testing. They are not enabled by default; a dedicated graphical hover layout picker and a confirmed lock-screen authentication fix are not yet available. Large or unsupported clipboard formats remain available through native history where supported.
 
 Package: aevorion-platform
+Version: 0.0.11-9
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2924
+Depends: libplasma6, libkf6configcore6, libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-9_amd64.deb
+Size: 271360
+MD5sum: 5d640dbf70756fd49b29749a655465ea
+SHA1: e1a8e41c0d68c079d298f0aef252bcc1c8758a79
+SHA256: 060e6bac200ab1cc010f45fa90878a03e412f86acdc90925000b7b709584683a
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-9 — Desktop Stabilization
+ .
+ Corrects three reported r8 desktop issues: restores the clean Aevorion top bar by hiding native sound, brightness, Bluetooth and network duplicates; introduces a default-enabled visual Win+Z Snap Layout picker for six native window placements; and improves clipboard history spacing, filters, preview and action organization.
+ .
+ Native system services, existing clipboard pins and the signed update mechanism are retained. The optional native window menu remains available. The experimental maximize-button hover, notification popup styling and lock-screen modifications remain separate and unvalidated. The visual picker and tray repair require actual KDE runtime verification.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
