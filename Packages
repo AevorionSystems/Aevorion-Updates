@@ -160,6 +160,133 @@ Description: Aevorion OS desktop integration and system applications
  Adds archive browsing, extraction and compression directly to Aevorion File Explorer. Open ZIP, 7z, RAR and TAR archives, including common compressed TAR formats; extract to the selected location or a new folder, and create ZIP, 7z and TAR archives. Archive operations provide live activity and cancellation, protect existing files from overwriting, and reject unsafe paths, links and special files. Password entry is available where the archive engine supports encryption. Improves the Chrome and automatic security updates window with a taller, screen-aware scrollable layout to prevent clipped status text. Existing signed update, security and desktop functionality is retained.
 
 Package: aevorion-platform
+Version: 0.0.11-1
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2508
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-1_amd64.deb
+Size: 226732
+MD5sum: 646a42e5662b026a0a54945268193847
+SHA1: 2b788124f0b57c1ada10d3ae898287be70405b3b
+SHA256: fedc56529cad31956bc1f1ed2692588bc14580e113e1aaea329c3e0c6803664d
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-1 — Native Windows Application Integration
+ .
+ Windows executables and MSI installers now open directly from File Explorer, managed file associations and existing Start menu shortcuts without first opening Windows Compatibility Center or showing routine launch confirmations. Existing per-application Wine environments and saved compatibility profiles are reused. Compatibility Settings remains available from the context menu. Direct launches run local malware checks and stop if a threat is detected or the check cannot complete. Unnecessary embedded executable analysis and GPU probes are skipped when not needed. Private launch logs record preparation, scan and runtime dispatch timings. First-time Wine setup or application-specific prompts may still appear; actual Windows application compatibility and startup speed vary.
+
+Package: aevorion-platform
+Version: 0.0.11-2
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2520
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-2_amd64.deb
+Size: 227196
+MD5sum: dd8a494c2e6b319f4b19c4fcc0aba0bf
+SHA1: 1868c43a81b7b2a702638e92783b563e578a78af
+SHA256: 3879d285dd7aeb502197cf714a82704876d1d826b3435798383cde79bfee9c0c
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-2 — Seamless Security Integration
+ .
+ Windows executables and MSI installers no longer start a separate antivirus scan when opened from File Explorer, Start shortcuts or the Compatibility Center. Aevorion Security remains available independently for manual scanning, quarantine and firewall management. Real-time protection can monitor selected Downloads, Desktop and Documents folders using the existing ClamAV daemon; choose log-only or blocking mode. Existing monitoring settings are preserved until changed. An optional daily Quick Scan runs in the desktop user session and can notify about scan alerts. Unmonitored paths and disabled or failed monitoring are not automatically checked at launch. Wine is not a sandbox; use trusted software. Real-time protection is not whole-device coverage.
+
+Package: aevorion-platform
+Version: 0.0.11-3
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2548
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-3_amd64.deb
+Size: 230036
+MD5sum: 94fefa90aa8d1ab8c62bc234220095ee
+SHA1: 9d5fa7a13dc2ad2af0f4310e7e2a5cd2db1cbc9c
+SHA256: b6d0c2f1cbc88b8c4e6f4fe2a52273d68ac8b900b6a0959e6d167a57846beaa9
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-3 — Desktop & Application Integration
+ .
+ The existing KDE Plasma notification history is exposed in the managed top-bar system tray, without extending the centered bottom dock or replacing the native notification service. Added a Recycle Bin desktop shortcut and File Explorer shortcut using the system trash viewer. File Explorer adds bounded image and UTF-8 text previews, Copy as path, and additional file property information. Installed Windows Apps provides candidate discovery, explicit Start shortcut registration, direct launching, file location and the existing Wine uninstaller for the selected environment. Settings adds links to notification, default application and startup settings. Task Manager groups detected Wine-hosted Windows executables separately. Existing application launch and antivirus behavior is retained. Native Plasma rendering, trash behavior and Windows installer integration require verification on the target OS. The trash viewer and notification center use KDE-native interfaces; installed app discovery is not a complete automatic installer inventory.
+
+Package: aevorion-platform
+Version: 0.0.11-4
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2632
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-4_amd64.deb
+Size: 237700
+MD5sum: d9ae03119f3eeda89339a1c303698314
+SHA1: cb91e841ad3b9e5dcdc2b416f30f6c76b8860402
+SHA256: c6e85d3d0442dcb00317e0ace50997ab3746a3b60552836683930048cee5d461
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-4 — Native Desktop Experience
+ .
+ Repairs the managed top-bar controls and introduces an Aevorion Notification Center and Recycle Bin. The desktop and Explorer use the same trash action, with guarded restoration, explicit permanent deletion and drag-and-drop handling. File Explorer gains staged copy progress, pause/cancel and conflict choices. Supported Windows installer-created Start Menu shortcuts are registered automatically; Task Manager gains user-owned process-tree termination. Installed Apps lists Linux desktop applications alongside Windows software, with Linux package management delegated to Discover. The build checks signing-key availability early and defers GPG signing until publication.
+ Development preview: native desktop behavior, removable-drive trash handling and Windows installer compatibility require guest testing. Native notification toasts are retained.
+
+Package: aevorion-platform
+Version: 0.0.11-5
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2636
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-5_amd64.deb
+Size: 237060
+MD5sum: 2fd00228d785441505f9167fdb115894
+SHA1: 8a75830111e6c063e8c056dd8b3cd8663bb1a2ac
+SHA256: c8c1ed8db5050683d161389ca4118cf5a11ec2d494b11ccd507c922f5b0fade8
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-5 — Desktop Stability Hotfix
+ .
+ Restores the managed hybrid top bar using the native notification tray, hides duplicate system indicators, and replaces the fixed r4 Recycle Bin widget with a standard desktop trash link. Aevorion File Explorer opens its guarded Recycle Bin viewer for supported trash-root requests. Retains safe trash and restoration operations, direct Windows launching, and deferred release signing. The custom notification applet is temporarily retired; native notification history and toast functionality remain available. Actual Plasma desktop, trash drag-and-drop, and session lock screen behavior require guest validation.
+
+Package: aevorion-platform
+Version: 0.0.11-6
+Architecture: amd64
+Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
+Installed-Size: 2672
+Depends: libkf6windowsystem6, systemsettings, libkf6kcmutilsquick6, libkf6coreaddons6, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, python3, python3-pyqt6, python3-dbus, python3-gi, udisks2, qt6-svg-plugins, plymouth, plymouth-themes, sddm, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-org-kde-plasma-plasma5support, gnupg, libarchive13t64
+Recommends: kcalc, spectacle, libnotify-bin, power-profiles-daemon, playerctl, pulseaudio-utils
+Conflicts: desktopos-platform
+Replaces: desktopos-platform
+Filename: pool/aevorion-platform_0.0.11-6_amd64.deb
+Size: 241788
+MD5sum: 92582d30960e6e8b54aa345f807da8b1
+SHA1: b9d8945d33e15e95c52843b35dff33a502dbec8b
+SHA256: 2d5be92b940c9347cf3090a1f8faa96ee5a07ab3b96ad7d40cb4932f4ed69d75
+Section: misc
+Priority: optional
+Description: Aevorion OS desktop integration and system applications
+ 0.0.11-6 — Desktop Personalization & Productivity
+ .
+ Adds independent hybrid top-bar height, opacity and visibility preferences with Always visible as the default; top-bar-only changes do not rebuild the bottom dock. Start and Search gain top-bar pin/unpin, taskbar unpin and desktop shortcut creation. File Explorer adds previewed numbered bulk rename for regular files, guarded session-only undo and on-demand storage information. Settings exposes native window behavior and keyboard shortcut configuration. A custom Clipboard settings window provides privacy, history-size, image and selection preferences and opens the existing native clipboard history. Fresh users receive nonpersistent clipboard history defaults. Task Manager adds process-group sorting by name, CPU, memory and disk I/O. Retains r5 notification fallback, standard Recycle Bin, direct Windows launching and deferred release signing. Custom notification UI, new desktop menu, custom snap layout overlay and native lock-screen button repair are not included. Actual Plasma and Qt desktop behavior requires guest validation.
+
+Package: aevorion-platform
 Version: 0.0.5-7
 Architecture: amd64
 Maintainer: Aevorion Systems <aevorionsystems@gmail.com>
